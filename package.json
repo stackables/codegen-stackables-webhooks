@@ -28,7 +28,7 @@
 		"@changesets/cli": "^3.0.3",
 		"@graphql-tools/load": "^9.0.2",
 		"@tsconfig/node26": "^26.0.0",
-		"@types/node": "^24.19.2",
+		"@types/node": "^26.0.0",
 		"axios": "^1.6.7",
 		"knip": "6.56.0",
 		"typescript": "^7.0.2"
